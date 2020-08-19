@@ -1,26 +1,37 @@
 # Introduction
 
-TODO
+The [Whole Brain Architecture Initiative (WBAI)](https://wba-initiative.org/en/) is organizing a [5th Hackathon](https://en.wikipedia.org/wiki/Hackathon) on the subject of Working Memory.
 
 # The Challenge
+
+The challenge in the 5th Hackathon is to develop biologically inspired models of Working Memory and demonstrate their capabilities in a set of psychology tests routinely used on humans and animals. A variety of [Delayed Match to Sample (DMTS)](https://en.wikipedia.org/wiki/Match-to-sample_task) tasks will be selected for this challenge.
 
 [More information](Challenge)
 
 # Resources
 
-[More information](Challenge)
+* [Previous WBAI Hackathons](https://wba-initiative.org/en/events/wba_hackathons/)
+* [Background reading](Resources)
 
 # Key Dates
 
-TODO
+Prior to the Hackathon, a Modelathon exercise has been announced to seek candidate models of Working Memory function.
+
+Due to Covid-19, the Hackathon has been delayed and may move to an online format.
+
+* 1st July 2020: [Pre-Hackathon Modelathon announced](https://wba-initiative.org/en/15968/)
+* 30th Sept 2020: [Pre-Hackathon Modelathon submission closes](https://wba-initiative.org/en/15968/)
+* To Be Confirmed
 
 # Participating
 
-TODO - teams, who, quals, etc.
+Participants are welcomed from any country. There are no prior qualifications. Entry and participation is free.
+
+Participants may choose to work in small teams.
 
 # Venue
 
-The 5th WBAI Hackathon will be an online event. 
+To be confirmed. If a physical venue is possible, it will likely be in Tokyo, Japan.
 
 # Contact
 
