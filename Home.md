@@ -6,13 +6,17 @@ TODO
 
 [More information](Challenge)
 
+# Resources
+
+[More information](Challenge)
+
 # Key Dates
 
 TODO
 
 # Participating
 
-TODO
+TODO - teams, who, quals, etc.
 
 # Venue
 
