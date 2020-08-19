@@ -4,7 +4,7 @@ TODO
 
 # The Challenge
 
-TODO
+[More information](Challenge)
 
 # Key Dates
 
