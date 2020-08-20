@@ -10,3 +10,6 @@ This hackathon is on the topic of Working Memory (WM). For some introduction to 
 We are planning to provide the following reference architecture for the 5th WBA Hackathon, which modelathon participants are encouraged but not obliged to use. It is not necessary to elaborate all components for the hackathon.
 
 ![Working Memory reference architecture](https://wba-initiative.org/wp-content/uploads/2020/07/2020WBAHackathonArchitecture.png)
+
+# Brain Information Flow Diagram (BIF)
+WBAI proposes the [Brain Information Flow Diagram (BIF)](https://docs.google.com/document/d/1l2C44Lp_Tjz6OgIm5bejcuyjkuaejL1xasRuxQpcXDQ/edit?usp=sharing) as a format for describing and sharing whole brain architecture.  Modelathon participants are requested to submit the model in BIF (spreadsheet format).  The BIF of the reference architecture is found [here](https://docs.google.com/spreadsheets/d/1me_uFe8MNAaMOMMqNKgDoaJ-Dxs8Yf1y1qjSFq2Pj30/edit?usp=sharing).
