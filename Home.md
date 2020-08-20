@@ -39,7 +39,7 @@ Due to Covid-19, the Hackathon has been delayed and may move to an online format
 * Entry and participation is free.
 * Participants may choose to work in small teams.
 * Your team should create a Github page for your work
-* [Register here](https://forms.gle/tPdPTem8q6zsCyhB7)
+* You can currently register for [the modelathon](https://wba-initiative.org/en/15968/).
 
 # Venue
 
@@ -47,5 +47,5 @@ To be confirmed. If a physical venue is possible, it will likely be in Tokyo, Ja
 
 # Contact
 
-WWW [https://wba-initiative.org/](https://wba-initiative.org/)
-[Twitter](https://twitter.com/wba_initiative)
+* WWW [https://wba-initiative.org/](https://wba-initiative.org/)  
+* [Twitter](https://twitter.com/wba_initiative)
