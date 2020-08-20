@@ -4,4 +4,7 @@ We are planning the 5th WBA Hackathon with the theme of working memory.  Since w
 
 ![Screenshots of typical screens. See text for details.](https://github.com/wbap/WM_Hackathon/blob/master/resources/typical_screens.png?raw=true)
 
+![Varying stimuli positions](https://github.com/wbap/WM_Hackathon/blob/master/resources/stimuli%20positions.png?raw=true)
+
 ![Mockup of views obtained by agent with foveated vision system. The agent controls the gaze position.](https://github.com/wbap/WM_Hackathon/blob/master/resources/tunnel_vision.png?raw=true)
+
