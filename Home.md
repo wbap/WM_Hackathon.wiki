@@ -4,7 +4,7 @@ The [Whole Brain Architecture Initiative (WBAI)](https://wba-initiative.org/en/)
 
 # The Challenge
 
-The challenge in the 5th Hackathon is to develop biologically inspired models of Working Memory and demonstrate their capabilities in a set of psychology tests routinely used on humans and animals. A variety of [Delayed Match to Sample (DMTS)](https://en.wikipedia.org/wiki/Match-to-sample_task) tasks will be selected for this challenge.
+The challenge in the 5th Hackathon is to develop biologically inspired models of Working Memory and demonstrate their capabilities in a set of psychology tests routinely used on humans and animals. A variety of Delayed [Match to Sample](https://en.wikipedia.org/wiki/Match-to-sample_task) (DMTS) tasks will be selected for this challenge.
 
 In these tasks, the software agent must choose to remember specific features on a screen, maintain these memories for a period of time, use them to complete the task, and then discard them when appropriate. These capabilities must be learned. 
 
