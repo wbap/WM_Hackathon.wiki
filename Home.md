@@ -25,9 +25,12 @@ Due to Covid-19, the Hackathon has been delayed and may move to an online format
 
 # Participating
 
-Participants are welcomed from any country. There are no prior qualifications. Entry and participation is free.
-
-Participants may choose to work in small teams.
+* Participants are welcomed from any country. 
+* There are no prior qualifications. 
+* Entry and participation is free.
+* Participants may choose to work in small teams.
+* Your team should create a Github page for your work
+* [Register here](https://forms.gle/tPdPTem8q6zsCyhB7)
 
 # Venue
 
