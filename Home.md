@@ -6,6 +6,14 @@ The [Whole Brain Architecture Initiative (WBAI)](https://wba-initiative.org/en/)
 
 The challenge in the 5th Hackathon is to develop biologically inspired models of Working Memory and demonstrate their capabilities in a set of psychology tests routinely used on humans and animals. A variety of [Delayed Match to Sample (DMTS)](https://en.wikipedia.org/wiki/Match-to-sample_task) tasks will be selected for this challenge.
 
+In these tasks, the software agent must choose to remember specific features on a screen, maintain these memories for a period of time, use them to complete the task, and then discard them when appropriate. These capabilities must be learned. 
+
+In addition, there are two extra elements of difficulty. 
+
+1. The rules of the game will change over time. The agent must learn to recognize these rule changes and adapt gameplay strategy, and WM behaviour, accordingly.
+
+2. The agent has an active vision system that only sees part of the screen at any time. The agent must learn strategies to control & schedule its gaze to obtain the necessary information. It also implies that WM must be used to selectively retain sequences of input.
+
 [More information](Challenge)
 
 # Resources
