@@ -1,0 +1,1 @@
+![Working Memory reference architecture](https://wba-initiative.org/wp-content/uploads/2020/07/2020WBAHackathonArchitecture.png)
