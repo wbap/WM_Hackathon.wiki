@@ -19,6 +19,7 @@ In addition, there are two extra elements of difficulty.
 # Resources
 
 * [Previous WBAI Hackathons](https://wba-initiative.org/en/events/wba_hackathons/)
+* [Reference architecture](Architecture)
 * [Background reading](Resources)
 
 # Key Dates
