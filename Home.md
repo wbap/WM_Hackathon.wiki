@@ -29,7 +29,7 @@ Due to Covid-19, the Hackathon has been delayed and may move to an online format
 
 * 1st July 2020: [Pre-Hackathon Modelathon announced](https://wba-initiative.org/en/15968/)
 * 30th Sept 2020: [Pre-Hackathon Modelathon submission closes](https://wba-initiative.org/en/15968/)
-* To Be Confirmed
+* Main event dates to be confirmed
 
 # Participating
 
