@@ -14,7 +14,7 @@ In addition, there are two extra elements of difficulty.
 
 2. The agent has an active vision system that only sees part of the screen at any time. The agent must learn strategies to control & schedule its gaze to obtain the necessary information. It also implies that WM must be used to selectively retain sequences of input.
 
-[More information](Challenge)
+More information to come...
 
 # Resources
 
