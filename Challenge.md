@@ -29,23 +29,27 @@ The objective is for the Agent to learn to use Working Memory to complete tasks.
 The agent is assumed to have central and peripheral vision (like human beings). That is, only the central field of vision has high resolution.  In order to recognize a figure precisely, the agent has to capture the figure in the central field.  Note that comparing figures this way requires working memory.
 
 # Task Details
-The screen is 
+The screen presented to the Agent is divided into 3 areas. At the top is the Sample area, where the original stimulus figure is displayed. The middle row contains the matching figure and one or more distractor figures. The bottom row contains buttons corresponding to the figures. The correct action is to "press" the button below the matching figure (In the example above, the **shape** of the correct figure is the same as the sample, while the color and orientation may differ. This is because in this session, the task is shape-matching.) Note that an option for "no matching figure" may be added in the hackathon as an additional game type. If the agent responds correctly, it is rewarded (+1). An incorrect answer results in a reward of -1.
 
 ![Screen areas](https://wba-initiative.org/wp-content/uploads/2020/06/2020WBAHackathonTaskView0.png)
 
-
-If the agent has responded correctly, it is rewarded.  The correct answer is to choose the button below the ‘same’ figure as the sample figure (in the example above, the shape of the correct figure is the same as the sample, while the color and orientation differ).
-Note that an option for ‘no same figure’ may be added in the hackathon.
-
-For a non-delayed sample matching task, the sample figure is presented during the selection of a target, where WM is still required as the agent has to retain information during gaze shifting.
+In the figure below, the full list of screens displayed are shown with numbers to indicate order. Specifically, the "delayed" task is illustrated, where the original sample is hidden before the choices are displayed.
 
 ![Screenshots of typical screens. See text for details.](https://github.com/wbap/WM_Hackathon/blob/master/resources/typical_screens.png?raw=true)
+
+## Variables
 
 Operations such as rotation and expansion may be applied to the figures to be compared (invariant object identification). In the delayed match-to-sample task, the judgment must be done after the reference figure disappears from the screen.
 Given a new task set, the agent is to learn which features should be attended from a few example answers presented before working on the task (few-shot imitative rule learning).
 
-
 ![Varying stimuli positions](https://github.com/wbap/WM_Hackathon/blob/master/resources/stimuli%20positions.png?raw=true)
+
+# Active vision system
+
+
+In a non-delayed sample matching task, the sample figure is presented during the selection of a target, where WM is still required as the agent has to retain information during gaze shifting.
+
+
 
 ![Effect of intent on gaze control. From Yarbus, 1967](https://upload.wikimedia.org/wikipedia/commons/d/d2/Yarbus_The_Visitor.jpg)
 
