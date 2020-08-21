@@ -1,15 +1,35 @@
 We are planning the 5th WBA Hackathon with the theme of working memory.  Since working memory is necessary for ‘fluid’ cognitive functions such as planning, its realization is one of the important steps toward AGI.
 
 # Challenge Overview
-(Delayed) Match-to-sample (DMTS) tasks will be used. A match-to-sample (MTS) task is a task to judge whether figures presented are the same.
+(Delayed) Match-to-sample (DMTS) tasks will be used. A match-to-sample (MTS) task is a task to find matching figures among distractor figures.
 
-In a delayed MTS task, the original figure is shown, and then hidden. Two or more candidates for the matching figure are displayed, and the correct (matching) one must be selected.
+In a delayed MTS task, the original figure is shown, and then hidden, so you have to remember its appearance. Two or more candidates for the matching figure are displayed, and the correct (matching) one must be selected.
 
 The correct figure is selected by pressing a button (human player) or generating an action (computer agent).
 
-Agents are allowed to pre-learn (e.g., learning that selecting a button leads to reward).
-The agent is assumed to have central and peripheral vision (like human beings). That is, only the central field of vision has high resolution.  In order to recognize a figure precisely, the agent has to capture the figure in the central field.  Note that comparing figures this way requires working memory.
+## Sessions
+Gameplay in the challenge is organized into Sessions. A session has 3 periods - a Tutoring period, in which the correct logic for the game is demonstrated several times; an inter-period, which signals transition from the Tutoring period, and a Gameplay period, in which the Agent (or human) player must generate the correct actions. 
+
+Game rules and logic persist for the duration of one Session only. Each Agent must complete many sessions.
+
 ![Flowcharts describing the Hackathon tasks](https://github.com/wbap/WM_Hackathon/blob/master/resources/outline.png?raw=true)
+
+## Phases
+The challenge is organized as 3 phases:
+
+1. Pretraining. During pretraining, Agents are allowed to slowly (statistically) learn typical features in the environment and how to control their gaze and select actions. However, no rewards are provided. Pretraining must therefore be unsupervised, or self-supervised according to some internal goals. The idea of pretraining is to develop some core capabilities before learning about the actual task.
+
+2. Training. During training, Agents are provided with Reward signals that indicate the correct response (or not). During this phase, Agents should learn strategies for solving the different game types, and potentially how to detect the current game logic by observing the tutoring actions. 
+
+3. Evaluation. In the Evaluation phase the Agent must not permanently learn. Rewards are provided for consistency and performance measurement. However, the Agent can vary its internal state during Sessions, representing temporary or fast learning in response to observed Tutoring or Rewards.
+
+## Objectives
+The objective is for the Agent to learn to use Working Memory to complete tasks. We envisage that the multi-task scenario presented requires working memory to retain current game rules and - in the delayed tasks - original stimulus figure. The pretraining and training phases are intended to permit lifelong learning of basic visual processing and motor strategies, and then learning to adapt these to a specific task.
+
+The agent is assumed to have central and peripheral vision (like human beings). That is, only the central field of vision has high resolution.  In order to recognize a figure precisely, the agent has to capture the figure in the central field.  Note that comparing figures this way requires working memory.
+
+# Task Details
+The screen is 
 
 ![Screen areas](https://wba-initiative.org/wp-content/uploads/2020/06/2020WBAHackathonTaskView0.png)
 
