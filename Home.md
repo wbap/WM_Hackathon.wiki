@@ -18,6 +18,8 @@ More information to come...
 
 # Resources
 
+* [Challenge details](Challenge)
+* [Pre-Hackathon Modelling exercise](https://wba-initiative.org/en/15968/)
 * [Previous WBAI Hackathons](https://wba-initiative.org/en/events/wba_hackathons/)
 * [Reference architecture](Architecture)
 * [Background reading](Resources)
