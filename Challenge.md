@@ -75,7 +75,7 @@ The figure below shows a mockup of typical vision sensor data as captured by the
 
 In the non-delayed sample matching task, even though the sample figure is presented during the selection of a target, WM is still required as the agent has to retain information during gaze shifting to the candidate matches.
 
-Gaze control strategies are an important aspect of the challenge. Studies of human gaze behaviour show that it is highly task dependent (see figure below, from [Wikipedia, citing a study by Yarbus (1967)](https://en.wikipedia.org/wiki/Eye_tracking#/media/File:Yarbus_The_Visitor.jpg).
+Gaze control strategies are an important aspect of the challenge. Studies of human gaze behaviour show that it is highly task dependent (see figure below, from [Wikipedia, citing a study by Yarbus (1967)](https://en.wikipedia.org/wiki/Eye_tracking#/media/File:Yarbus_The_Visitor.jpg)). This implies higher cognitive functions influence gaze behaviour.
 
 ![Effect of intent on gaze control. From Yarbus, 1967](https://upload.wikimedia.org/wikipedia/commons/d/d2/Yarbus_The_Visitor.jpg)
 
