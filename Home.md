@@ -16,13 +16,13 @@ In addition, there are two extra elements of difficulty.
 
 More information to come...
 
-# Resources
+# Key info
 
 * [Challenge details](Challenge)
 * [Pre-Hackathon Modelling exercise](https://wba-initiative.org/en/15968/)
 * [Previous WBAI Hackathons](https://wba-initiative.org/en/events/wba_hackathons/)
 * [Reference architecture](Architecture)
-* [Background reading](Resources)
+* [Background reading & other resources](Resources)
 
 # Key Dates
 
