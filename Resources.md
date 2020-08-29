@@ -7,9 +7,11 @@
 doi:10.3390/brainsci7050049 (2017) URL: [https://doi.org/10.3390/brainsci7050049](https://doi.org/10.3390/brainsci7050049)
 
 ### Computational theories of working memory
-* O'Reilly, R. C., Munakata, Y., Frank, M. J.: "Making Working Memory Work: A Computational Model of Learning in the Prefrontal Cortex and Basal Ganglia". Neural Computation 18, 283–328 (2006). URL:[http://psych.colorado.edu/~oreilly/papers/OReillyFrank06_pbwm.pdf](http://psych.colorado.edu/~oreilly/papers/OReillyFrank06_pbwm.pdf)
+* O'Reilly, R. C., Munakata, Y., Frank, M. J.: "Making Working Memory Work: A Computational Model of Learning in the Prefrontal Cortex and Basal Ganglia". Neural Computation 18, 283–328 (2006). URL:http://psych.colorado.edu/~oreilly/papers/OReillyFrank06_pbwm.pdf
 
-* Prefrontal cortex Basal ganglia Working Memory (PBWM) URL:[https://en.wikipedia.org/wiki/Prefrontal_cortex_basal_ganglia_working_memory](https://en.wikipedia.org/wiki/Prefrontal_cortex_basal_ganglia_working_memory)
+* Prefrontal cortex Basal ganglia Working Memory (PBWM) URL:https://en.wikipedia.org/wiki/Prefrontal_cortex_basal_ganglia_working_memory
+
+* Randall C. O'Reilly, R. Soto: "A Model of the Phonological Loop: Generalization and Binding" (NIPS 2001) URL:https://papers.nips.cc/paper/2025-a-model-of-the-phonological-loop-generalization-and-binding
 
 ### Gaze control
 * Okihide Hikosaka, et al.: “Role of the Basal Ganglia in the Control of Purposive Saccadic Eye Movements,” Physiol Rev, 80(3):953-78. doi:10.1152/physrev.2000.80.3.953 (2000). URL: [https://doi.org/10.1152/physrev.2000.80.3.953](https://doi.org/10.1152/physrev.2000.80.3.953)
