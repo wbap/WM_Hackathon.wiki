@@ -1,4 +1,4 @@
-# WBAI WM Hackathon Dev Environment using Docker
+# Deploy and Develop with Docker
 
 ## Requirements
 - Docker
@@ -59,7 +59,14 @@ Then use the script `build-docker.sh [image name]` to build a local copy of the 
 
 You can then modify the `run-docker.sh` script to refer to your custom image name, and run as above.
 
-# Running without Docker
+## Using Tensorboard
+The suggested way to use Tensorboard, is to run it locally on the host, not in the Docker container. That way, you have more control over how it is run, and it won't be shut down when you stop the container.
+
+The local source code folder is mounted into the Docker container and the outputs will be in the `/run` subfolder. Pass this in as the location of summary files for Tensorboard.
+
+i.e. `tensorboard --logdir=WM_Hackathon/run`
+
+# Deploy and Develop without Docker
 This is useful if you use a Mac and you want to see the PyGame GUI (which is a special case that does not work).
 The instructions show how you can create your own Conda environment for development and running.
 
