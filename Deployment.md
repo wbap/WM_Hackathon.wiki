@@ -75,6 +75,10 @@ You can use it to create a conda environment with the command below, see instruc
 
 2. Then, when you want to dev and run, change into the environment. This is a platform specific command. It is usually:
 
+    `conda activate wm_env`
+
+On same systems you may need to use:
+
     `source activate wm_env`
 
 3. Finally, you need to setup a dependency, the project `cerenaut-pt-core` by following the `README.md`. In brief, navigate to the folder and then use the following command:
