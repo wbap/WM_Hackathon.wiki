@@ -66,6 +66,8 @@ The local source code folder is mounted into the Docker container and the output
 
 i.e. `tensorboard --logdir=WM_Hackathon/run`
 
+Note that it is also possible to run Tensorboard in the Docker container. The `run-in-docker.sh` script already maps the default Tensorboard port to the localhost. To run it, you will need to manually get a shell into your Docker container or modify the `run-in-docker.sh` scripts.
+
 # Deploy and Develop without Docker
 This is useful if you use a Mac and you want to see the PyGame GUI (which is a special case that does not work).
 The instructions show how you can create your own Conda environment for development and running.
