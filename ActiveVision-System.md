@@ -14,7 +14,7 @@ The paths are specific to our machines, so you'll need to modify those when runn
 ## Pre-train (on m2s) and run m2l with Active Vision
 
 ### Generate data
-`sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python generate.py m2s-v0 configs/m2s_av_env.json 5000 ./data/gen_m2s_av`
+`sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python generate.py m2s-v0 configs/m2s_av_env.json 2000 ./data/gen_m2s_av`
 
 
 ### Pre-train fovea
