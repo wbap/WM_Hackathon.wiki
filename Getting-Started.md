@@ -1,5 +1,5 @@
 # Requirements
-You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [https://github.com/wbap/WM_Hackathon/wiki/Development-Environment](Development Environment) for more information.
+You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment) for more information.
 
 # Tasks
 4 tasks are included in this repository:
