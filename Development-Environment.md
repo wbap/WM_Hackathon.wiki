@@ -1,6 +1,6 @@
 # Table of Contents
-1. [Using Docker for your Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment/_edit#deploy-and-develop-with-docker)
-2. [Setup your own Development Environment](#Deploy and Develop without Docker)
+1. [Using Docker for your Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#using-docker-for-your-development-environment)
+2. [Setup your own Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#setup-your-own-development-environment)
 
 
 # Using Docker for your Development Environment
