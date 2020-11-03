@@ -3,8 +3,8 @@
 2. [Tasks](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#tasks)
 3. [Agent architecture](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#agent-architecture)
 4. [Human gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#human-gameplay)
-5. [Pretraining phase](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#pretraining-phase)
-6. [Stub Agent Validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#stub-agent-validation)
+5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#training-the-agent)
+6. [Stub Agent validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#stub-agent-validation)
 7. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#unit-tests)
 
 # Requirements
@@ -33,7 +33,7 @@ These tests allow you to evaluate custom env gameplay manually. This helps you g
 ## Delayed Match to Sample task
 `python keyboard_agent.py dm2s-v0 configs/dm2s_env.json `
 
-# Training the agent
+# Stub Agent gameplay
 
 Before training the agent, you must pretrain parts of the model on a custom environment without rewards. This has two parts: 
 1. Pre-generate some data from the environment. 
@@ -83,7 +83,7 @@ This command will train the default stub agent on the full image, using a pretra
 
 To work effectively, you will need to pre-train the visual cortices. If you don't want to load a pre-trained model, you can set the field `"load"` to `null` in STUB_ENV_CONFIG_FILE.
 
-# Stub Agent Validation 
+# Stub Agent validation 
 The Stub Agent is provided as a working baseline for you to build on. You can change any part you wish, but the intention is for you to focus on adding working memory to enable the agent to solve the DM2S task.
 
 This section describes the steps that can be performed to validate the functionality of the provided stub agent, and that the architecture as a whole can solve tasks. The stub agent, with a view of the full image, is pretrained and then trained via RL on the M2S task.
