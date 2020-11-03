@@ -1,17 +1,13 @@
-# Install custom Gym environment:
-You need to pre-install the custom Gym environments contained in this repository.
-
-```
-cd WM_Hackathon/env
-pip install --ignore-installed --no-deps -e .
-```
+# Requirements
+You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [https://github.com/wbap/WM_Hackathon/wiki/Development-Environment](Development Environment) for more information.
 
 # Tasks
-3 tasks are included in this repository:
+4 tasks are included in this repository:
 
 1. Simple task - a grid world, in which the agent must move to a goal position. Then the goal moves to a new position.
 2. Match-to-Sample (M2S) task. An agent is shown a sample, and then given a choice of two other samples to match it. The correct match will be the same in one attribute, such as colour or shape. False matches vary in the necessary attribute. The relevant attribute varies from game to game, and the correct logic is learned by watching a tutor play the game first. 
 3. Delayed Match-to-Sample (DM2S). As M2S, but the sample to match is displayed briefly before the possible choices are displayed. The sample to match must be memorized. The rules of the game 
+4. Move-to-Light (M2L) task - a simple test case for the active vision system. See [Active Vision System](https://github.com/wbap/WM_Hackathon/wiki/ActiveVision-System) for more information.
 
 # Agent architecture
 The Agent comprises an active vision system, a pre-trained visual cortex, and other brain regions trained by Reinforcement Learning.
