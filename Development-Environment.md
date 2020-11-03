@@ -90,6 +90,14 @@ On same systems you may need to use:
 
     `source activate wm_env`
 
-3. Finally, you need to setup a dependency, the project `cerenaut-pt-core` by following the `README.md`. In brief, navigate to the folder and then use the following command:
+3. Install custom Gym environment:
+You need to pre-install the custom Gym environments contained in this repository.
+
+```
+cd WM_Hackathon
+pip install --ignore-installed --no-deps -e .
+```
+
+4. Finally, you need to setup a dependency, the project `cerenaut-pt-core` by following the `README.md`. In brief, navigate to the folder and then use the following command:
 
     `python setup.py develop` 
