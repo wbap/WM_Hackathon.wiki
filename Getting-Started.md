@@ -1,11 +1,11 @@
 # Table of Contents
-1. [Requirements](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#requirements)
-2. [Tasks](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#tasks)
-3. [Agent architecture](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#agent-architecture)
-4. [Human gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#human-gameplay)
-5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#training-the-agent)
-6. [Stub Agent validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#stub-agent-validation)
-7. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#unit-tests)
+1. [Requirements](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#requirements)
+2. [Tasks](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#tasks)
+3. [Agent architecture](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#agent-architecture)
+4. [Human gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#human-gameplay)
+5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#training-the-agent)
+6. [Stub Agent validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#stub-agent-validation)
+7. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#unit-tests)
 
 # Requirements
 You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment) for more information.
