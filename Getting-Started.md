@@ -104,3 +104,14 @@ Example output:
 
 The rewards are min/mean/max per epoch.
 Should optimize to around 0/4/5.
+
+## Retina
+Test the operation of the Retina on an example image with the following command.
+The test creates matplotlib plots that are shown in a GUI and saved to file `results.png`.
+
+`python tests/test_retina.py resources/screen_example.jpg`
+
+## Positional Encoding
+Visualise the function of positional encoding with the following test. The output is an image `positional_encoding.png`.
+
+`python tests/positional_encoding.py`
