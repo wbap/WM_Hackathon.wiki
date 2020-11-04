@@ -7,7 +7,7 @@ Example commands to play the game manually and with an agent are shown below (us
 The paths are specific to our machines, so you'll need to modify those when running.
 
 
-## Human play the active vision game
+## Human gameplay of the active vision game
 `python keyboard_agent.py m2l-v0 configs/m2l_av_env.json`
 
 
