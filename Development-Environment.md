@@ -22,7 +22,7 @@ The WM_Hackathon project contains a basic agent that can solve the match the sam
 This deployment solution allows you to run the software on any machine running docker. The environment is set up for you already. 
 You will have a local copy of the code for development with your preferred tools. It will be mounted inside the container for running.
 
-There is a Docker Image called wb_wm_hackathon available on Docker Hub. It contains te environment setup to run the software. 
+There is a Docker Image called `wb_wm_hackathon` available on Docker Hub. It contains the environment setup to run the software. 
 When you run a command using the scripts in this folder, the Image will be automatically downloaded, cached on your local machine, and used to create a container. Your commands will then be run inside the container.
 
 The container allows you to utilise the GPU if your machine has one.
@@ -35,16 +35,16 @@ If you are using a Mac, you can easily create a conda environment to run the sof
 	- WM_Hackathon repository
 	- cerenaut-pt-core repository
 3. Running the code
-    - Navigate to the `/env` folder
-    - All you need to do is pass a given command to the script `bash run-docker.sh` to run it in the container.
+    - Navigate to the repository root folder
+    - All you need to do is pass a given command to the script `deployment/run-docker.sh` to run it in the container.
     - The full usage instructions are:
     `run-docker.sh [absolute path to wm code] [absolute path to cerenaut-pt-core code] [boolean for GPU or not] [command and params to run in container]`
 
     Examples:
 
-    `../deployment/run-docker.sh ~/Dev/WM_Hackathon ~/Dev/cerenaut-pt-core false python keyboard_agent.py m2s-v0 configs/m2s_env.json`
+    `deployment/run-docker.sh ~/Dev/WM_Hackathon ~/Dev/cerenaut-pt-core false python keyboard_agent.py m2s-v0 configs/m2s_env.json`
 
-    See the main README for examples of other commands that can be run e.g. to pretrain the visual cortex or to train the agent to complete the m2s task.
+    See [Getting Started](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started) for examples of other commands that can be run e.g. to pretrain the visual cortex or to train the agent to complete the M2S task.
 
     NOTE: If you are on Ubuntu, you'll need to use `sudo`
 
