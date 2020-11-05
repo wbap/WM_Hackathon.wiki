@@ -34,4 +34,4 @@ The paths are specific to our machines, so you'll need to modify those when runn
 
 
 ### Run move_to_light game
-`sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python train_stub_agent.py m2l-v0 configs/m2l_av_env.json configs/stub_model_av.json configs/stub_agent_av.json`
+`sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python train_stub_agent.py m2l-v0 configs/m2l_av_env.json configs/stub_agent_env_av.json configs/stub_agent_av.json`
