@@ -26,4 +26,4 @@ The codebase is illustrated from different perspectives below showing:
 
 ![Inheritance Hierarchy](https://github.com/wbap/WM_Hackathon/blob/master/resources/Inheritance%20hierarchy.png)
 
-![Architecture Diagram](https://github.com/wbap/WM_Hackathon/blob/master/resources/Architecture%20diagram.png)
+![Architecture Diagram](https://github.com/wbap/WM_Hackathon/blob/master/resources/Architecture%20diagram.pdf)
