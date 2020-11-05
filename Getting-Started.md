@@ -5,7 +5,8 @@
 4. [Human gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#human-gameplay)
 5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started#stub-agent-gameplay)
 6. [Stub Agent validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#stub-agent-validation)
-7. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#unit-tests)
+7. [Visualisations](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#visualisations) 
+8. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#unit-tests)
 
 # Requirements
 You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment) for more information.
@@ -54,15 +55,15 @@ Examples:
 ## Pre-training modules
 Each module that requires pretraining should be pretrained separately. Examples:
 
+**Fovea**
 `python pretrain_visual_cortex.py --config ./configs/pretrain_fovea.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=fovea --model-file=./data/pretrain/fovea.pt --epochs 10`
 
+**Peripheral**
 `python pretrain_visual_cortex.py --config ./configs/pretrain_peripheral.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=peripheral --model-file=./data/pretrain/peripheral.pt --epochs 10`
 
-`python pretrain_visual_cortex.py --config ./configs/pretrain_full.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=full --model-file=./data/pretrain/full.pt --epochs 10`
+To view the output of pretraining, you can examine the Tensorboard output in the `./run` directory (see the [Visualisation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#visualisations) section below).
 
-To view the output of pretraining, you can examine the tensorboard output in the ./run directory.
-
-To start tensorboard in this folder, use a command such as:
+To start Tensorboard in this folder, use a command such as:
 
 `tensorboard --logdir=. --port=6008 --samples_per_plugin images=200`
 
