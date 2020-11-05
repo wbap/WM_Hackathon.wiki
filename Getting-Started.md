@@ -78,7 +78,7 @@ AGENT_CONFIG_FILE should configure the RL-trained agent network[s].
 
 Example:
 
-`python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_model_full.json configs/stub_agent_full.json`
+`python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
 
 This command will train the default stub agent on the full image, using a pretrained visual cortex, and learn via RL to play the M2S task.
 
@@ -92,7 +92,7 @@ This section describes the steps that can be performed to validate the functiona
 1. `python keyboard_agent.py m2s-v0 configs/m2s_env.json` 
 2. `python generate.py m2s-v0 configs/m2s_env.json 2000 ./data/gen_m2s`
 3. `python pretrain_visual_cortex.py --config ./configs/pretrain_full.json --env m2s-v0 --env-config ./configs/m2s_env.json --env-data-dir=./data/gen_m2s --env-obs-key=full --model-file=./data/pretrain/full.pt --epochs 7`
-4. `python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_model_full.json configs/stub_agent_full.json`
+4. `python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
 
 
 Example output:
