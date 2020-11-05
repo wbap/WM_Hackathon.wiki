@@ -13,3 +13,15 @@ We are planning to provide the following reference architecture for the 5th WBA 
 
 # Brain Information Flow Diagram (BIF)
 WBAI proposes the [Brain Information Flow Diagram (BIF)](https://docs.google.com/document/d/1l2C44Lp_Tjz6OgIm5bejcuyjkuaejL1xasRuxQpcXDQ/edit?usp=sharing) as a format for describing and sharing whole brain architecture.  Modelathon participants are requested to submit the model in BIF (spreadsheet format).  The BIF of the reference architecture is found [here](https://docs.google.com/spreadsheets/d/1me_uFe8MNAaMOMMqNKgDoaJ-Dxs8Yf1y1qjSFq2Pj30/edit?usp=sharing).
+
+
+# Code Architecture
+The reference architecture above has been implemented in code. A number of frameworks have been used including PyGame for implementing gameplay, RLLib (for Reinforcement Learning) and PyTorch (for Machine Learning models). 
+The codebase is illustrated from different perspectives below showing:
+- Software stack
+- Inheritance hierarchy
+- Architecture diagram
+
+![Inheritance Hierarchy](https://github.com/wbap/WM_Hackathon/blob/master/resources/Inheritance%20hierarchy.png)
+![Software stack](https://github.com/wbap/WM_Hackathon/blob/master/resources/Software%20stack.png)
+![Architecture Diagram](https://github.com/wbap/WM_Hackathon/blob/master/resources/Architecture%20diagram.png)
