@@ -97,6 +97,8 @@ This section describes the steps that can be performed to validate the functiona
 # Visualisations
 [Tensorboard](https://www.tensorflow.org/tensorboard) is the primary method for visualisations for monitoring and debugging. `Summary` files are written to disk during code execution. By default, they are written to the `./runs` folder. From the command line, run Tensorboard, which serves a web page GUI (by default at `localhost:6006`) to inspect the values that have been written (including scalar plots, images and more).
 
+The agent training and pre-training scripts write summaries. ActiveVision and Retina summaries can be enabled via their respective config files.
+
 # Unit tests
 These tests verify the performance of the provided stubs.
 
