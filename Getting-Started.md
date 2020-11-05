@@ -20,6 +20,7 @@ You must have a Development Environment to develop and run the code. You can use
 
 # Agent architecture
 The Agent comprises an active vision system, a pre-trained visual cortex, and other brain regions trained by Reinforcement Learning.
+The system architecture is described at [Architecture](https://github.com/wbap/WM_Hackathon/wiki/Architecture)
 
 # Human gameplay
 These tests allow you to evaluate custom env gameplay manually. This helps you get a feel for the games and rules.
