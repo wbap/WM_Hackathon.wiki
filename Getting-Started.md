@@ -5,7 +5,7 @@
 4. [Human gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#human-gameplay)
 5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started#stub-agent-gameplay)
 6. [Stub Agent validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#stub-agent-validation)
-7. [Visualisations](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#visualisations) 
+7. [Visualisations](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#visualisations) 
 8. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#unit-tests)
 
 # Requirements
@@ -61,7 +61,7 @@ Each module that requires pretraining should be pretrained separately. Examples:
 **Peripheral**
 `python pretrain_visual_cortex.py --config ./configs/pretrain_peripheral.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=peripheral --model-file=./data/pretrain/peripheral.pt --epochs 10`
 
-To view the output of pretraining, you can examine the Tensorboard output in the `./run` directory (see the [Visualisation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/_edit#visualisations) section below).
+To view the output of pretraining, you can examine the Tensorboard output in the `./run` directory (see the [Visualisation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#visualisations) section below).
 
 To start Tensorboard in this folder, use a command such as:
 
