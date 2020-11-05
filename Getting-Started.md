@@ -3,7 +3,7 @@
 2. [Tasks](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#tasks)
 3. [Agent architecture](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#agent-architecture)
 4. [Human gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#human-gameplay)
-5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#training-the-agent)
+5. [Stub Agent gameplay](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started#stub-agent-gameplay)
 6. [Stub Agent validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#stub-agent-validation)
 7. [Unit tests](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#unit-tests)
 
