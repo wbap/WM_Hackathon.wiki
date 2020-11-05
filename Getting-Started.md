@@ -87,7 +87,7 @@ To work effectively, you will need to pre-train the visual cortices. If you don'
 # Stub Agent validation 
 The Stub Agent is provided as a working baseline for you to build on. You can change any part you wish, but the intention is for you to focus on adding working memory to enable the agent to solve the DM2S task.
 
-This section describes the steps that can be performed to validate the functionality of the provided stub agent, and that the architecture as a whole can solve tasks. The stub agent, with a view of the full image, is pretrained and then trained via RL on the M2S task.
+This section describes the steps that can be performed to validate the functionality of the provided stub agent, and that the architecture as a whole can solve tasks. First, play the game manually (step 1). Then the stub agent, with a view of the full image, is pretrained (steps 2 and 3) and then trained via RL on the M2S task (step 4).
 
 1. `python keyboard_agent.py m2s-v0 configs/m2s_env.json` 
 2. `python generate.py m2s-v0 configs/m2s_env.json 2000 ./data/gen_m2s`
