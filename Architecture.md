@@ -22,7 +22,7 @@ The codebase is illustrated from different perspectives below showing:
 - Inheritance hierarchy
 - Architecture diagram
 
-All diagrams can be viewed at "resources/diagrams.pdf"
+All diagrams can be viewed at "resources/architectural diagrams.pdf"
 
 ![Software stack](https://github.com/wbap/WM_Hackathon/blob/master/resources/Software%20stack.png)
 
