@@ -94,6 +94,18 @@ This section describes the steps that can be performed to validate the functiona
 3. `python pretrain_visual_cortex.py --config ./configs/pretrain_full.json --env m2s-v0 --env-config ./configs/m2s_env.json --env-data-dir=./data/gen_m2s --env-obs-key=full --model-file=./data/pretrain/full.pt --epochs 7`
 4. `python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_model_full.json configs/stub_agent_full.json`
 
+
+Example output:
+`353: reward  -5.86/  0.19/  5.98 len 100.00`
+
+The format of the message is:
+`[step]: reward [min]/ [mean]/ [max] [# measurements per epoch]
+It should optimize to around 0/4.5/6.
+
+An example screenshot from Tensorboard showing plots of these quantities is shown below.
+
+![Stub Agent Validation Tensorboard](https://github.com/wbap/WM_Hackathon/blob/master/resources/stub%20agent%20validation%20tensorboard.png)
+
 # Visualisations
 [Tensorboard](https://www.tensorflow.org/tensorboard) is the primary method for visualisations for monitoring and debugging. `Summary` files are written to disk during code execution. By default, they are written to the `./runs` folder. From the command line, run Tensorboard, which serves a web page GUI (by default at `localhost:6006`) to inspect the values that have been written (including scalar plots, images and more).
 
@@ -109,7 +121,7 @@ Example output:
 ` 71 reward   0.00/  1.87/  4.00 len 389.30 saved tmp/simple/checkpoint_71/checkpoint-71`
 
 The rewards are min/mean/max per epoch.
-Should optimize to around 0/4/5.
+It should optimize to around 0/4/5.
 
 ## Retina
 Test the operation of the Retina on an example image with the following command.
