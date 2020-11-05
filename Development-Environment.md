@@ -85,7 +85,7 @@ The instructions show how you can create your own Conda environment for developm
 1. The file `environment.yaml` defines all of the dependencies that are required.
 You can use it to create a conda environment with the command below, see instructions [here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).:
 
-    `conda env create -f environment.yml`.
+    `conda env create -f environment.yml`
 
 2. Then, when you want to dev and run, change into the environment. This is a platform specific command. It is usually:
 
