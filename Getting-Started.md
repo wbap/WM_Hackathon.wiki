@@ -87,7 +87,8 @@ This command will train the default stub agent on the full image, using a pretra
 
 To work effectively, you will need to pre-train the visual cortices. If you don't want to load a pre-trained model, you can set the field `"load"` to `null` in STUB_ENV_CONFIG_FILE.
 
-# Stub Agent validation 
+# Validation
+## Stub Agent validation 
 The Stub Agent is provided as a working baseline for you to build on. You can change any part you wish, but the intention is for you to focus on adding working memory to enable the agent to solve the DM2S task.
 
 This section describes the steps that can be performed to validate the functionality of the provided stub agent, and that the architecture as a whole can solve tasks. First, play the game manually (step 1). Then the stub agent, with a view of the full image, is pretrained (steps 2 and 3) and then trained via RL on the M2S task (step 4).
@@ -108,6 +109,9 @@ It should optimize to around 0/4.5/6.
 An example screenshot from Tensorboard showing plots of these quantities is shown below.
 
 ![Stub Agent Validation Tensorboard](https://github.com/wbap/WM_Hackathon/blob/master/resources/stub%20agent%20validation%20tensorboard.png)
+
+## Active Vision validation 
+Follow the steps at [Active Vision System](https://github.com/wbap/WM_Hackathon/wiki/Active-Vision-System)
 
 # Visualisations
 [Tensorboard](https://www.tensorflow.org/tensorboard) is the primary method for visualisations for monitoring and debugging. `Summary` files are written to disk during code execution. By default, they are written to the `./runs` folder. From the command line, run Tensorboard, which serves a web page GUI (by default at `localhost:6006`) to inspect the values that have been written (including scalar plots, images and more).
