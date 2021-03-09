@@ -1,6 +1,4 @@
-## Submission Process
-
-### Naming Restrictions
+# Naming Restrictions
 - The class name `Agent` and filepath `agent/agent.py` class must remain the same
 - The class name `AgentEnv` and filepath `gym_game/envs/agent_env.py` must remain the same
 - The `model_name` variable passed must be called `agent_model`
@@ -11,7 +9,7 @@
    - `dm2s_env_*.json`: this includes `color`, `position` and `shape` variants
    - `m2s_env_*.json`: this includes `color`, `position` and `shape` variants 
 
-### Preparing the Submission
+# Preparing the Submission
 To prepare for submitting your code to CodaLab, ensure that you've met all the naming requirements to ensure that your
 model is properly evaluated. It is advisable to remove any unnecessary logs, files or other data that was produced during training, 
 in order to reduce the overall size of your submission. For example, TensorBoard events generated during training can be
