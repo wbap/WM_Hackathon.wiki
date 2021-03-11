@@ -19,7 +19,8 @@ model is properly evaluated. It is advisable to remove any unnecessary logs, fil
 in order to reduce the overall size of your submission. For example, TensorBoard events generated during training can be
 significantly large in size, as can intermediate model checkpoints.
 
-After cleaning up the submission folder, you can compress into a ZIP file. Ensure that you are archiving the actual contents of the directory, rather than the directory itself.
+After cleaning up the submission folder, you can compress into a ZIP file. Ensure that you are archiving the actual contents of the folder, rather than the folder itself. For example, rather than compressing `WM_Hackathon` folder directly (by right-clicking in the GUI, or command-line), instead go into the folder and select the files to compress. See below for a command-line example:
+
 
 Head over to the 'Participate' section in the CodaLab competition, and then to 'Submit / View Results'. Clicking the 'Submit' button will
 prompt you to select the submission archive ZIP file. Depending on the size, it may take a few minutes to be submitted and CodaLab does not provide a user friendly visual indication of this.
