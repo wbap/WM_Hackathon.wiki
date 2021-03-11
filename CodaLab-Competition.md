@@ -19,7 +19,7 @@ model is properly evaluated. It is advisable to remove any unnecessary logs, fil
 in order to reduce the overall size of your submission. For example, TensorBoard events generated during training can be
 significantly large in size, as can intermediate model checkpoints.
 
-After cleaning up the submission folder, you can compress into a ZIP file. Ensure that you are archiving the actual contents of the folder, rather than the folder itself. For example, rather than compressing `WM_Hackathon` folder directly (by right-clicking in the GUI, or command-line), instead go into the folder and select the files to compress. See below for a command-line example:
+After cleaning up the submission folder, you can compress its contents into a ZIP file. Ensure that you are archiving the contents of the submission folder, rather than the folder itself. For example, on macOS/Linux, rather than compressing entire `WM_Hackathon` using right-click option then 'Compress', instead change into the folder and select all the files/folders inside then right-click and 'Compress'. This avoids creating an additional parent directory when extracting the archive. Alternatively, see below for a command-line example:
 
 ```
 cd WM_Hackathon/
