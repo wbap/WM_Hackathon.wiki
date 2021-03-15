@@ -85,15 +85,21 @@ The instructions show how you can create your own Conda environment for developm
 1. The file `environment.yaml` defines all of the dependencies that are required.
 You can use it to create a conda environment with the command below, see instructions [here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).:
 
-    `conda env create -f environment.yml`
+```
+conda env create -f environment.yml
+```
 
 2. Then, when you want to dev and run, change into the environment. This is a platform specific command. It is usually:
 
-    `conda activate wm_env`
+```
+conda activate wm_env
+```
 
 On same systems you may need to use:
 
-    `source activate wm_env`
+```
+source activate wm_env
+```
 
 3. Install custom Gym environment:
 You need to pre-install the custom Gym environments contained in this repository.
