@@ -111,4 +111,6 @@ pip install --ignore-installed --no-deps -e .
 
 4. Finally, you need to setup a dependency, the project `cerenaut-pt-core` by following the `README.md`. In brief, navigate to the folder and then use the following command:
 
-    `python setup.py develop` 
+```
+python setup.py develop
+```
