@@ -85,8 +85,6 @@ The instructions show how you can create your own Conda environment for developm
 - Source code
     - WM_Hackathon [repository](https://github.com/wbap/WM_Hackathon)
     - cerenaut-pt-core [repository](https://github.com/Cerenaut/cerenaut-pt-core)
-
-## Requirements
 - Conda
     - Follow instructions on [website](https://www.anaconda.com) to set it up locally
    
