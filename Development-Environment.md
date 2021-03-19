@@ -82,18 +82,27 @@ This is useful if you use a Mac and you want to see the PyGame GUI (which is a s
 The instructions show how you can create your own Conda environment for development and running.
 
 ## Requirements
+- Source code
+    - WM_Hackathon [repository](https://github.com/wbap/WM_Hackathon)
+    - cerenaut-pt-core [repository](https://github.com/Cerenaut/cerenaut-pt-core)
+
+## Requirements
 - Conda
     - Follow instructions on [website](https://www.anaconda.com) to set it up locally
    
-## Instructions
-1. The file `environment.yaml` defines all of the dependencies that are required.
+## Getting Started
+1. Clone the code
+	- WM_Hackathon repository
+	- cerenaut-pt-core repository
+
+2. The file `WM_Hackathon/deployment/environment.yaml` defines all of the dependencies that are required.
 You can use it to create a conda environment with the command below, see instructions [here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).:
 
 ```
 conda env create -f environment.yml
 ```
 
-2. Then, when you want to dev and run, change into the environment. This is a platform specific command. It is usually:
+3. Then, when you want to dev and run, change into the environment. This is a platform specific command. It is usually:
 
 ```
 conda activate wm_env
@@ -105,7 +114,7 @@ On same systems you may need to use:
 source activate wm_env
 ```
 
-3. Install custom Gym environment:
+4. Install custom Gym environment:
 You need to pre-install the custom Gym environments contained in this repository.
 
 ```
@@ -113,7 +122,7 @@ cd WM_Hackathon
 pip install --ignore-installed --no-deps -e .
 ```
 
-4. Finally, you need to setup a dependency, the project `cerenaut-pt-core` by following the `README.md`. In brief, navigate to the folder and then use the following command:
+5. Finally, you need to setup a dependency, the project `cerenaut-pt-core` by following the `README.md`. In brief, navigate to the folder and then use the following command:
 
 ```
 python setup.py develop
