@@ -1,3 +1,4 @@
+The WM_Hackathon project contains a basic agent that can solve the match the sample task. It is provided as a basis for improved agents.
 This page explains how you can easily set up a development environment for this project.
 There are two approaches, you can use a Docker container, or set up a Conda environment.
 If you are using a Mac, the Docker container does not work fully i.e. it is not possible to view the graphical user interface. Therefore, if you want to play the challenge manually and you are using a Mac, you should choose the Conda option.
@@ -22,7 +23,6 @@ If you are using a Mac, the Docker container does not work fully i.e. it is not 
 	- cerenaut-pt-core [repository](https://github.com/Cerenaut/cerenaut-pt-core)
 
 ## Background
-The WM_Hackathon project contains a basic agent that can solve the match the sample task. It is provided as a basis for improved agents.
 This deployment solution allows you to run the software on any machine running docker. The environment is set up for you already. 
 You will have a local copy of the code for development with your preferred tools. It will be mounted inside the container for running.
 
