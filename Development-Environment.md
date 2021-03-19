@@ -1,3 +1,7 @@
+This page explains how you can easily set up a development environment for this project.
+There are two approaches, you can use a Docker container, or set up a Conda environment.
+If you are using a Mac, the Docker container does not work fully i.e. it is not possible to view the graphical user interface. Therefore, if you want to play the challenge manually and you are using a Mac, you should choose the Conda option.
+
 # Table of Contents
 1. [Using Docker for your Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#using-docker-for-your-development-environment)
 2. [Set up your own Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#set-up-your-own-development-environment)
