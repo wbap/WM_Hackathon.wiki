@@ -1,4 +1,5 @@
-The CodaLab competition is [here](https://competitions.codalab.org/competitions/29717?secret_key=1584f8b2-d8b9-431f-81c0-da7fc633f271#learn_the_details)
+The CodaLab competition is [here](https://competitions.codalab.org/competitions/29849?secret_key=6a823470-d83b-4691-b21c-d1702e7854e8)
+
 
 ## Submission Process
 
