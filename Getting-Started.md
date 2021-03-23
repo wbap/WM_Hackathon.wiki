@@ -12,12 +12,18 @@
 You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment) for more information.
 
 # Tasks
-4 tasks are included in this repository:
+
+This repository contains a stubbed architecture designed to be used as a starting point for tackling the DM2S task.
+The architecture, described here [Architecture](https://github.com/wbap/WM_Hackathon/wiki/Architecture), includes an Active Vision system.
+
+4 tasks are included in this repository, described below. The first 3 of them are validation tasks. They do not solve the full DM2S task, but are designed to test various aspects of the system, including the RL learning that takes place.
+The stubbed architecture can solve the first 3, but not the 4th, which is the DM2S task. 
+Note that the 2nd task is a simplified version of DM2S, without a delay. The stubbed architecture solves this _without_ active vision enabled. See examples for elaboration.
 
 1. Simple task - a grid world, in which the agent must move to a goal position. Then the goal moves to a new position.
 2. Match-to-Sample (M2S) task. An agent is shown a sample, and then given a choice of two other samples to match it. The correct match will be the same in one attribute, such as colour or shape. False matches vary in the necessary attribute. The relevant attribute varies from game to game, and the correct logic is learned by watching a tutor play the game first. 
-3. Delayed Match-to-Sample (DM2S). As M2S, but the sample to match is displayed briefly before the possible choices are displayed. The sample to match must be memorized. The rules of the game 
-4. Move-to-Light (M2L) task - a simple test case for the active vision system. See [[Active Vision System]] for more information.
+3. Move-to-Light (M2L) task - a simple test case for the active vision system. See [[Active Vision System]] for more information.
+4. Delayed Match-to-Sample (DM2S). As M2S, but the sample to match is displayed briefly before the possible choices are displayed. The sample to match must be memorized. The rules of the game 
 
 # Agent architecture
 The Agent comprises an active vision system, a pre-trained visual cortex, and other brain regions trained by Reinforcement Learning.
