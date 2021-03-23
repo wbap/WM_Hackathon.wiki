@@ -71,6 +71,12 @@ Examples:
 ## Pre-training modules
 Each module that requires pre-training should be pre-trained separately. Examples:
 
+### Passive Vision (used for Match to Sample validatio)
+
+`python pretrain_visual_cortex.py --config ./configs/pretrain_full.json --env m2s-v0 --env-config ./configs/m2s_env.json --env-data-dir=./data/gen_m2s --env-obs-key=full --model-file=./data/pretrain/full.pt --epochs 7`
+
+### Active Vision (required for Delayed Match to Sample)
+
 **Fovea**
 
 `python pretrain_visual_cortex.py --config ./configs/pretrain_fovea.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=fovea --model-file=./data/pretrain/fovea.pt --epochs 10`
@@ -106,12 +112,11 @@ To work effectively, you will need to pre-train the visual cortices. If you don'
 # Validation
 ## Base Agent validation 
 
-This section describes the steps that can be performed to validate the functionality of the provided base agent, and that the architecture as a whole can solve tasks. First, play the game manually (step 1). Then the base agent, with a view of the full image, is pre-trained (steps 2 and 3) and then trained via RL on the M2S task (step 4).
+This section describes the steps that can be performed to validate the functionality of the provided base agent, and that the architecture as a whole can solve tasks. First, play the game manually (step 1). 
+Then the base agent, with a view of the full image can operate. It is trained via RL on the M2S task (step 2).
 
 1. `python keyboard_agent.py m2s-v0 configs/m2s_env.json` 
-2. `python generate.py m2s-v0 configs/m2s_env.json 2000 ./data/gen_m2s`
-3. `python pretrain_visual_cortex.py --config ./configs/pretrain_full.json --env m2s-v0 --env-config ./configs/m2s_env.json --env-data-dir=./data/gen_m2s --env-obs-key=full --model-file=./data/pretrain/full.pt --epochs 7`
-4. `python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
+2. `python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
 
 
 Example output:
