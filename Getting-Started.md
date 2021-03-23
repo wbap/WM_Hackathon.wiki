@@ -11,21 +11,23 @@
 # Requirements
 You must have a Development Environment to develop and run the code. You can use a Docker container that has already been prepared, or set it up yourself. See [Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment) for more information.
 
-# Tasks
-This repository contains an agent to be used as a starting point for tackling the DM2S task.
+# Overview
+This repository contains a base agent (with stubs for some brain regions) and a set of tasks, including the competition task, DM2S. The base agent is provided as a working baseline for you to build on. You can change any part you wish, but the intention is for you to focus on adding working memory to enable the agent to solve the DM2S task.
+
 The Agent comprises an active vision system, a pre-trained visual cortex, and other brain regions trained by Reinforcement Learning.
 The system architecture is described at [Architecture](https://github.com/wbap/WM_Hackathon/wiki/Architecture)
 
-There are 4 tasks included in this repository, described below. The first 3 of them are validation tasks. They do not solve the full DM2S task, but are designed to test various aspects of the system, including the RL learning that takes place.
-The stubbed architecture can solve the first 3, but not the 4th, which is the DM2S task. 
-Note that the 2nd task is a simplified version of DM2S, without a delay. The stubbed architecture solves this _without_ active vision enabled. See examples for elaboration.
+## Tasks
+There are 4 tasks included in this repository, described below. The first 3 of them are validation tasks. They do not solve the full DM2S task, but are designed to validate various aspects of the system.
+The final task is DM2S, which the agent cannot solve in its current form.
 
 The tasks are:
+1. **Simple task** - A grid world, in which the agent must move to a goal position. Then the goal moves to a new position.
+2. **Match-to-Sample (M2S) task**. An agent is shown a sample, and then given a choice of two other samples to match it. The correct match will be the same in one attribute, such as colour or shape. False matches vary in the necessary attribute. The relevant attribute varies from game to game, and the correct logic is learned by watching a tutor play the game first. 
+3. **Move-to-Light (M2L) task** - A simple test case for the active vision system. See [[Active Vision System]] for more information.
+4. **Delayed Match-to-Sample (DM2S) task** As M2S, but the sample to match is displayed briefly before the possible choices are displayed. The sample to match must be memorized. The rules of the game 
 
-1. Simple task - a grid world, in which the agent must move to a goal position. Then the goal moves to a new position.
-2. Match-to-Sample (M2S) task. An agent is shown a sample, and then given a choice of two other samples to match it. The correct match will be the same in one attribute, such as colour or shape. False matches vary in the necessary attribute. The relevant attribute varies from game to game, and the correct logic is learned by watching a tutor play the game first. 
-3. Move-to-Light (M2L) task - a simple test case for the active vision system. See [[Active Vision System]] for more information.
-4. Delayed Match-to-Sample (DM2S). As M2S, but the sample to match is displayed briefly before the possible choices are displayed. The sample to match must be memorized. The rules of the game 
+Note that M2S is a simplified version of DM2S, without a delay. The stubbed architecture solves this _without_ active vision enabled. It is the main validation test. Running it is explained in [Validation]() below. 
 
 # Human gameplay
 These tests allow you to evaluate custom env gameplay manually. This helps you get a feel for the games and rules.
@@ -97,10 +99,9 @@ This command will train the default stub agent on the full image, using a pretra
 To work effectively, you will need to pre-train the visual cortices. If you don't want to load a pre-trained model, you can set the field `"load"` to `null` in STUB_ENV_CONFIG_FILE.
 
 # Validation
-## Stub Agent validation 
-The Stub Agent is provided as a working baseline for you to build on. You can change any part you wish, but the intention is for you to focus on adding working memory to enable the agent to solve the DM2S task.
+## Base Agent validation 
 
-This section describes the steps that can be performed to validate the functionality of the provided stub agent, and that the architecture as a whole can solve tasks. First, play the game manually (step 1). Then the stub agent, with a view of the full image, is pre-trained (steps 2 and 3) and then trained via RL on the M2S task (step 4).
+This section describes the steps that can be performed to validate the functionality of the provided base agent, and that the architecture as a whole can solve tasks. First, play the game manually (step 1). Then the base agent, with a view of the full image, is pre-trained (steps 2 and 3) and then trained via RL on the M2S task (step 4).
 
 1. `python keyboard_agent.py m2s-v0 configs/m2s_env.json` 
 2. `python generate.py m2s-v0 configs/m2s_env.json 2000 ./data/gen_m2s`
