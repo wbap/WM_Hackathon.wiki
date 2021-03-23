@@ -27,7 +27,12 @@ The tasks are:
 3. **Move-to-Light (M2L) task** - A simple test case for the active vision system. See [[Active Vision System]] for more information.
 4. **Delayed Match-to-Sample (DM2S) task** As M2S, but the sample to match is displayed briefly before the possible choices are displayed. The sample to match must be memorized. The rules of the game 
 
-Note that M2S is a simplified version of DM2S, without a delay. The stubbed architecture solves this _without_ active vision enabled. It is the main validation test. Running it is explained in [Validation]() below. 
+Note that M2S is a simplified version of DM2S, without a delay. The stubbed architecture solves this _without_ active vision enabled. It is the main validation test. Running it is explained in [Validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#validation) below. 
+
+## Vision Systems
+The base agent can be configured for passive or active vision in the agent config file.
+In passive vision mode, only one image of the environment is captured for the vision system, referred to by default as `full`. 
+In [active vision](https://github.com/wbap/WM_Hackathon/wiki/Active-Vision-System) mode, there is an image for the `fovea` and for the `periphery`. See the [Active Vision](https://github.com/wbap/WM_Hackathon/wiki/Active-Vision-System) page for more information. Details on running the Active Vision validation are also below in the [Validation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#validation) section.
 
 # Human gameplay
 These tests allow you to evaluate custom env gameplay manually. This helps you get a feel for the games and rules.
