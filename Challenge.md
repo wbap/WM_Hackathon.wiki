@@ -66,6 +66,17 @@ The attribute that determines a correct "match" to the sample figure varies betw
 
 ![Varying stimuli positions](https://github.com/wbap/WM_Hackathon/blob/master/resources/stimuli%20positions.png?raw=true)
 
+## Scoring Details
+Each task has ten runs to use the average score.  
+* Non-delayed shape: 60 points total  
+* Non-delayed color: 20 points total  
+* Non-delayed bar position: 20 points total  
+* Delayed shape: 120 points total  
+* Delayed color: 40 points total  
+* Delayed bar position: 40 points total  
+
+Total score: 300 points total  
+
 # Active vision system
 The agent is will implement to have central and peripheral vision (like human beings). That is, only the central field of vision has high resolution. In order to recognize the figures precisely, the agent has to capture the figure in the central field. Comparing figures this way requires working memory. In addition the Agent must have motor strategies (optionally pre-trained) to explore the full screen and find the figures that are relevant to the task. 
 
