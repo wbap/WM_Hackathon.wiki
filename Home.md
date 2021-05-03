@@ -15,25 +15,21 @@ In addition, there are two extra elements of difficulty.
 
 2. The agent has an active vision system that only sees part of the screen at any time. The agent must learn strategies to control & schedule its gaze to obtain the necessary information. It also implies that WM must be used to selectively retain sequences of input.
 
-More information to come...
-
 # Key info
 
+* [Call for Participation](https://wba-initiative.org/en/18626/)
 * [Challenge details](Challenge)
-* [Pre-Hackathon Modelling exercise](https://wba-initiative.org/en/15968/)
-* [Previous WBAI Hackathons](https://wba-initiative.org/en/events/wba_hackathons/)
+* [CodaLab Competition](CodaLab-Competition)
 * [Reference architecture](Architecture)
 * [Background reading & other resources](Resources)
+* [Pre-Hackathon Modelling exercise](https://wba-initiative.org/en/15968/)
+* [Previous WBAI Hackathons](https://wba-initiative.org/en/events/wba_hackathons/)
 
 # Key Dates
 
-Prior to the Hackathon, a Modelathon exercise has been announced to seek candidate models of Working Memory function.
-
-Due to Covid-19, the Hackathon has been delayed and may move to an online format.
-
-* 1st July 2020: [Pre-Hackathon Modelathon announced](https://wba-initiative.org/en/15968/)
-* 30th Sept 2020: [Pre-Hackathon Modelathon submission closes](https://wba-initiative.org/en/15968/)
-* Main event dates to be confirmed
+* 1st May 2021: Entry starts
+* 31nd August 2021: Entry ends
+* 30th September 2021: Result announcement (TBD)
 
 # Participating
 
@@ -42,11 +38,11 @@ Due to Covid-19, the Hackathon has been delayed and may move to an online format
 * Entry and participation is free.
 * Participants may choose to work in small teams.
 * Your team should create a Github page for your work
-* You can currently register for [the modelathon](https://wba-initiative.org/en/15968/).
+* You can register from [this page](https://wba-initiative.org/en/18626/).
 
 # Venue
 
-To be confirmed. If a physical venue is possible, it will likely be in Tokyo, Japan.
+To be held on [the CodaLab platform](https://competitions.codalab.org/).
 
 # Contact
 
