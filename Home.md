@@ -43,7 +43,7 @@ In addition, there are two extra elements of difficulty.
 
 # Venue
 
-To be held on [the CodaLab platform](https://competitions.codalab.org/).
+Held on [the CodaLab platform](https://competitions.codalab.org/).
 
 # Contact
 
