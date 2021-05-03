@@ -1,6 +1,7 @@
 # Introduction
 
-The [Whole Brain Architecture Initiative (WBAI)](https://wba-initiative.org/en/) is organizing a 5th [Hackathon](https://en.wikipedia.org/wiki/Hackathon) on the subject of Working Memory.
+The [Whole Brain Architecture Initiative (WBAI)](https://wba-initiative.org/en/) is organizing the 5th WBA [Hackathon](https://en.wikipedia.org/wiki/Hackathon) on the subject of Working Memory.  
+To participate, please visit [the Call for Participation page](https://wba-initiative.org/en/18626/).
 
 # The Challenge
 
