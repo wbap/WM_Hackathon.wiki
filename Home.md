@@ -19,6 +19,7 @@ In addition, there are two extra elements of difficulty.
 
 * [Call for Participation](https://wba-initiative.org/en/18626/)
 * [Challenge details](Challenge)
+* [Getting Started](Getting-Started)
 * [CodaLab Competition](CodaLab-Competition)
 * [Reference architecture](Architecture)
 * [Background reading & other resources](Resources)
