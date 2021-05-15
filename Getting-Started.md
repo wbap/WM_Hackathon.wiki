@@ -95,7 +95,7 @@ To start Tensorboard in this folder, use a command such as:
 This actually trains the Reinforcement-Learning parts of the Agent on the task. It reloads pretrained networks for posterior cortex and other brain modules that are not trained rapidly or via RL.
 
 Command structure: 
-`python train_stub_agent.py TASK_ENV TASK_ENV_CONFIG_FILE STUB_ENV_CONFIG_FILE AGENT_CONFIG_FILE`
+`python train_agent.py TASK_ENV TASK_ENV_CONFIG_FILE STUB_ENV_CONFIG_FILE AGENT_CONFIG_FILE`
 
 Note that STUB_ENV_CONFIG_FILE should configure and reload pretrained networks (e.g. Cortex). 
  
