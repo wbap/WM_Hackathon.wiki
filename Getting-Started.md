@@ -79,11 +79,11 @@ Each module that requires pre-training should be pre-trained separately. Example
 
 **Fovea**
 
-`python pretrain_visual_cortex.py --config ./configs/pretrain_fovea.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=fovea --model-file=./data/pretrain/fovea.pt --epochs 10`
+`python pretrain_visual_cortex.py --config ./configs/pretrain_fovea.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen_dm2s --env-obs-key=fovea --model-file=./data/pretrain/fovea.pt --epochs 10`
 
 **Peripheral**
 
-`python pretrain_visual_cortex.py --config ./configs/pretrain_peripheral.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen --env-obs-key=peripheral --model-file=./data/pretrain/peripheral.pt --epochs 10`
+`python pretrain_visual_cortex.py --config ./configs/pretrain_peripheral.json --env dm2s-v0 --env-config ./configs/dm2s_env.json --env-data-dir=./data/gen_dm2s --env-obs-key=peripheral --model-file=./data/pretrain/peripheral.pt --epochs 10`
 
 To view the output of pretraining, you can examine the Tensorboard output in the `./run` directory (see the [Visualisation](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started/#visualisations) section below).
 
