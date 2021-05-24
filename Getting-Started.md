@@ -103,7 +103,7 @@ AGENT_CONFIG_FILE should configure the RL-trained agent network[s].
 
 Example:
 
-`python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
+`python train_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
 
 This command will train the default stub agent on the full image, using a pretrained visual cortex, and learn via RL to play the M2S task.
 
