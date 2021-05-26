@@ -29,7 +29,8 @@ In addition, there are two extra elements of difficulty.
 # Key Dates
 
 * 1st May 2021: Entry starts
-* 31nd August 2021: Entry ends
+* 5th June: Orientation event
+* 31st August 2021: Entry ends
 * 30th September 2021: Result announcement (TBD)
 
 # Participating
