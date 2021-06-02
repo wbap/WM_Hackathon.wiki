@@ -40,11 +40,17 @@ These tests allow you to evaluate custom env gameplay manually. This helps you g
 ## Simple RL task
 `python keyboard_agent.py simple-v0 configs/simple_env_human.json`
 
+ Keys: `1`-Up, `2`-Right, `3`-Down, `2`-Left
+
 ## Match to Sample task
 `python keyboard_agent.py m2s-v0 configs/m2s_env.json `
 
+ Keys: `1`-Left, `2`-Right
+
 ## Delayed Match to Sample task
 `python keyboard_agent.py dm2s-v0 configs/dm2s_env.json `
+
+ Keys: `1`-Left, `2`-Right
 
 # Stub Agent gameplay
 
