@@ -1,7 +1,7 @@
 We are planning the 5th WBA Hackathon with the theme of working memory.  Since working memory is necessary for ‘fluid’ cognitive functions such as planning, its realization is one of the important steps toward AGI.
 
 # Challenge Overview
-(Delayed) Match-to-sample (DMTS) tasks will be used. A match-to-sample (MTS) task is a task to find matching figures among distractor figures.
+(Delayed) Match-to-sample (DM2S) tasks will be used. A match-to-sample (MTS) task is a task to find matching figures among distractor figures.
 
 In a delayed MTS task, the original figure is shown, and then hidden, so you have to remember its appearance. Two or more candidates for the matching figure are displayed, and the correct (matching) one must be selected.
 
