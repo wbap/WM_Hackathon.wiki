@@ -33,3 +33,5 @@ prompt you to select the submission archive ZIP file. Depending on the size, it 
 ## Evaluation
 
 The evaluation script will import your custom agent model, by importing the `Agent` class, and load the checkpoint specified in `agent_av_pretrained.json`. It will run multiple evaluation runs, one for each mode (color, position, shape) within each game type (Delayed Match to Sample and Match to Sample). The individual run score will be averaged over the 10 trials, and total score will be computed as well.
+
+The evaluation script will run your submission within a Docker container using the [same Docker image](https://github.com/wbap/WM_Hackathon/tree/master/deployment) available in the repository. As such, please ensure that your code works within that environment to ensure that your submission is successful.
