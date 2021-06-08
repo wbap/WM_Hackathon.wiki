@@ -17,8 +17,16 @@ The paths are specific to our machines, so you'll need to modify those when runn
 ## Human gameplay of the active vision game
 `python keyboard_agent.py m2l-v0 configs/m2l_av_env.json`
 
+## Run move_to_light (ml2) game with Active Vision
 
-## Pre-train (on m2s) and run m2l with Active Vision
+`sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python train_stub_agent.py m2l-v0 configs/m2l_av_env.json configs/stub_agent_env_av.json configs/stub_agent_av.json`
+
+
+## Pre-train (on m2s)
+
+The pre-trained models are provided in the repo. However, if you want to change the hyperparameters and pre-train you are welcome.
+It involves generating input data, then training, as below. 
+
 
 ### Generate data
 `sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python generate.py m2s-v0 configs/m2s_av_env.json 2000 ./data/gen_m2s_av`
@@ -32,6 +40,3 @@ The paths are specific to our machines, so you'll need to modify those when runn
 `sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python pretrain_visual_cortex.py --config ./configs/pretrain_peripheral.json --env m2s-v0 --env-config ./configs/m2s_av_env.json --env-data-dir=./data/gen_m2s_av --env-obs-key=peripheral --model-file=./data/pretrain_m2s_av/peripheral.pt --epochs 7`
 
 
-
-### Run move_to_light game
-`sudo deployment/run-docker.sh ~/agief-remote-run/WM_Hackathon/ ~/agief-remote-run/cerenaut-pt-core/ true python train_stub_agent.py m2l-v0 configs/m2l_av_env.json configs/stub_agent_env_av.json configs/stub_agent_av.json`
