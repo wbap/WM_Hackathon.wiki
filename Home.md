@@ -48,5 +48,6 @@ Held on [the CodaLab platform](https://competitions.codalab.org/).
 
 # Contact
 
-* WWW [https://wba-initiative.org/](https://wba-initiative.org/)  
-* [Twitter](https://twitter.com/wba_initiative)
+* web [https://wba-initiative.org/](https://wba-initiative.org/)  
+* [twitter](https://twitter.com/wba_initiative)
+* email: hackathon2021 [at] wba-initiative.org
