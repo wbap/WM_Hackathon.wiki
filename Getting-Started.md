@@ -122,7 +122,7 @@ This section describes the steps that can be performed to validate the functiona
 Then the base agent, with a view of the full image can operate. It is trained via RL on the M2S task (step 2).
 
 1. `python keyboard_agent.py m2s-v0 configs/m2s_env.json` 
-2. `python train_stub_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
+2. `python train_agent.py m2s-v0 configs/m2s_env.json configs/stub_agent_env_full.json configs/stub_agent_full.json`
 
 
 Example output:
