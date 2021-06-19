@@ -13,14 +13,21 @@ If you are using a Mac, the Docker container does not work fully i.e. it is not 
 ## Requirements
 - Docker
     - Follow instructions on [website](https://www.docker.com) to set it up locally (depends on your environment)
+    - Windows
+        - Docker Desktop for Windows
+            - WSL2 “Windows Subsystem for Linux” (Follow [instructions](https://docs.microsoft.com/en-us/windows/wsl/install-win10#manual-installation-steps):  Manual Installation Step 1 - 5)
 - X11 if you want to display a GUI
+    - Windows
+        - For example, [VcXsrv Windows X Server](https://sourceforge.net/projects/vcxsrv/) (Enter ‘-ac’ as a Additional parameters when starting XLaunch)
+
 - NVIDIA Docker Package (if you have an NVIDIA GPU)
-    - NOTE: This will not apply if you are using a Mac.
+    - NOTE: This will not apply if you are using a Mac / Windows.
     - Follow instructions on [website](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#installing-on-ubuntu-and-debian)
 
 - Source code
 	- WM_Hackathon [repository](https://github.com/wbap/WM_Hackathon)
 	- cerenaut-pt-core [repository](https://github.com/Cerenaut/cerenaut-pt-core)
+	- NOTE: With [Git for Windows](https://gitforwindows.org/), do not set the line-ending to “Checkout Windows-style”(core.autocrlf=true).
 
 ## Background
 This deployment solution allows you to run the software on any machine running docker. The environment is set up for you already. 
@@ -29,7 +36,7 @@ You will have a local copy of the code for development with your preferred tools
 There is a Docker Image called `wb_wm_hackathon` available on Docker Hub. It contains the environment setup to run the software. 
 When you run a command using the scripts in this folder, the Image will be automatically downloaded, cached on your local machine, and used to create a container. Your commands will then be run inside the container.
 
-The container allows you to utilise the GPU if your machine has one.
+The container allows you to utilise the GPU if your machine has one (Linux Only).
 It will also by default, utilise X11 on your machine to display the GUI, which is relevant when you want to play the game as a human and see the screen (as opposed to letting the agent play the game without displaying anything to the user). Note that this is not supported for Macs. 
 If you are using a Mac, you can easily create a conda environment to run the software (more below)
 
@@ -43,6 +50,9 @@ If you are using a Mac, you can easily create a conda environment to run the sof
     - All you need to do is pass a given command to the script `deployment/run-docker.sh` to run it in the container.
     - The full usage instructions are:
     `run-docker.sh [absolute path to wm code] [absolute path to cerenaut-pt-core code] [boolean for GPU or not] [command and params to run in container]`
+    - Windows
+        - Use the script `deployment/run-docker.ps1` on Windows PowerShell.
+
 
     Examples:
 
@@ -51,6 +61,8 @@ If you are using a Mac, you can easily create a conda environment to run the sof
     See [Getting Started](https://github.com/wbap/WM_Hackathon/wiki/Getting-Started) for examples of other commands that can be run e.g. to pretrain the visual cortex or to train the agent to complete the M2S task.
 
     NOTE: If you are on Ubuntu, you'll need to use `sudo`
+
+    NOTE: With `deployment/run-docker.ps1` on Windows PowerShell, `~` cannot be used. Please use the full path.
 
 4. Development
     - While running the code, you can monitor and debug using Tensorboard. 
