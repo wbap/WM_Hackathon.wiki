@@ -21,6 +21,6 @@ The codebase is illustrated from different perspectives below showing:
 - Software stack / Inheritance hierarchy
 - Architecture diagram
 
-![Inheritance Hierarchy](https://github.com/wbap/WM_Hackathon/blob/master/resources/Inheritance%2hierarchy.png)
+![Inheritance Hierarchy](https://github.com/wbap/WM_Hackathon/blob/master/resources/Inheritance%20hierarchy.png)
 
-![Architecture Diagram](https://github.com/wbap/WM_Hackathon/blob/master/resources/Architecture%2diagram.png)
+![Architecture Diagram](https://github.com/wbap/WM_Hackathon/blob/master/resources/Architecture%20diagram.png)
