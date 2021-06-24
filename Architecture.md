@@ -18,13 +18,8 @@ WBAI proposes the [Brain Information Flow Diagram (BIF)](https://docs.google.com
 # Code Architecture
 The reference architecture above has been implemented in code. A number of frameworks have been used including PyGame for implementing gameplay, RLLib (for Reinforcement Learning) and PyTorch (for Machine Learning models). 
 The codebase is illustrated from different perspectives below showing:
-- Software stack
-- Inheritance hierarchy
+- Software stack / Inheritance hierarchy
 - Architecture diagram
-
-All diagrams can be viewed at ["resources/architectural diagrams.pdf"](https://github.com/wbap/WM_Hackathon/blob/master/resources/Architectural%20diagrams.pdf)
-
-![Software stack](https://github.com/wbap/WM_Hackathon/blob/master/resources/Software%20stack.png)
 
 ![Inheritance Hierarchy](https://github.com/wbap/WM_Hackathon/blob/master/resources/Inheritance%20hierarchy.png)
 
