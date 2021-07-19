@@ -6,6 +6,7 @@ If you are using a Mac, the Docker container does not work fully i.e. it is not 
 # Table of Contents
 1. [Using Docker for your Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#using-docker-for-your-development-environment)
 2. [Set up your own Development Environment](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#set-up-your-own-development-environment)
+3. [GPU Usage](https://github.com/wbap/WM_Hackathon/wiki/Development-Environment#gpu-usage)
 
 
 # Using Docker for your Development Environment
@@ -137,3 +138,19 @@ pip install --ignore-installed --no-deps -e .
 ```
 python setup.py develop
 ```
+
+# GPU Usage
+
+## Pre-training with PyTorch
+
+For any non-agent model pre-training (e.g. vision components), the framework will automatically detect and use the GPU when available. You can verify that PyTorch can detect and use the GPU in your environment (Docker or otherwise), by running `python -c 'import torch; print(torch.cuda.is_available())'` which should return `True` if PyTorch can utilise the GPU.
+
+If this returns `False` and you have a functioning GPU, this could mean that the CUDA versions are not aligned with the relevant PyTorch version or your system's NVIDIA driver. Please report any issues you encounter on the Slack.
+
+## Training Agents with Ray
+
+Ray does not automatically detect and utilise the GPU, and it has to be explicitly specified in your agent configuration file. To modify these settings, you can update the `agent_av.json` file (or equivalent) and modify the `agent` section in JSON file.
+
+Set `num_gpus` to the number of GPUs available in your environment, and set `num_gpus_per_worker` to number of workers you would like to deploy per GPU. The setting of these parameters will entirely depend on your environment and system. Typically, algorithms such as A3C, will be more limited by the CPU rather than the GPU.
+
+During evaluation, the competition will be using CPU only for inference, so please ensure that the `agent_av_pretrained.json` file in your final submission to the competition is only configured for the CPU.
