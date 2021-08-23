@@ -95,7 +95,7 @@ To view the output of pretraining, you can examine the Tensorboard output in the
 
 To start Tensorboard in this folder, use a command such as:
 
-`tensorboard --logdir=. --port=6008 --samples_per_plugin images=200`
+`tensorboard --logdir . --port=6008 --samples_per_plugin images=200`
 
 ## Training the RL agent
 This actually trains the Reinforcement-Learning parts of the Agent on the task. It reloads pretrained networks for posterior cortex and other brain modules that are not trained rapidly or via RL.
