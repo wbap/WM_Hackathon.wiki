@@ -165,4 +165,4 @@ The test creates matplotlib plots that are shown in a GUI and saved to file `res
 ## Positional Encoding
 Visualise the function of positional encoding with the following test. The output is an image `positional_encoding.png`.
 
-`python tests/positional_encoding.py`
+`python tests/test_positional_encoding.py`
